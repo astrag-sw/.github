@@ -29,6 +29,9 @@ We manage projects from tendering and planning through design, procurement, impl
 | [Level Crossing Control](https://astrag.com.tr/en/our-products/level-crossing-control/) | Independent SIL4 level crossing solution with optional obstacle detection and remote diagnostics |
 | [Platform Screen Doors](https://astrag.com.tr/en/our-products/platform-screen-doors/) | Modular door systems up to SIL4 with a safety interface to CBTC |
 | [Depot Management System](https://astrag.com.tr/en/our-products/depot-management-system/) | Depot control up to SIL4, adaptable to complex layouts and mainline signalling interfaces |
+| SCADA System | Centralized monitoring and control of railway systems and equipment |
+| Point Heating System | Heating of railway points to keep them free of snow and ice |
+| Detection, Maintenance, and Support System (DMS) | Detection, maintenance and support functions for signalling systems |
 
 ## Engineering Services
 
